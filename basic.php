@@ -119,8 +119,7 @@ $context = stream_context_create([
     ],
 ]);
 
-$token = '2922250a3b334d6f9b12cf7cf6068af0';
-//14ce65e35ddc44089721102697ab9ef4
+$token = 'zzzxxxxxxx50acccc4d6f9b12cx6068af0';
 
 $url = "http://api.findip.net/{$ip}/?token={$token}";
 
