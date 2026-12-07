@@ -55,7 +55,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['ip'])) {
         ],
     ]);
 
-    $token = '2922250a3b334d6f9b12cf7cf6068af0'; // Replace with your actual API key
+    $token = 'zzzzxxxxxxx50acccc4d6f9b12cx6068af0'; // Replace with your actual API key
     $url = "http://api.findip.net/{$ip}/?token={$token}";
 
     $response = file_get_contents($url, false, $context);
