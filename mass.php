@@ -111,7 +111,7 @@ $context = stream_context_create([
 
 if(isset($_POST['sub']) && !empty($_POST['urls'])){
 
-$token = 'b02246bf00f045d4b0a5968617544507';
+$token = 'b02207';
 
  $name=htmlspecialchars($_POST['name']);
  $urls=htmlspecialchars($_POST['urls']);
