@@ -133,7 +133,7 @@ $context = stream_context_create([
     ],
 ]);
 
-$token = '675d36e9bd0c3689391835cxl5d6c9c';
+$token = '67';
 
 $url = "https://geocode.maps.co/reverse?lat={$la}&lon={$lo}&api_key={$token}";
 
