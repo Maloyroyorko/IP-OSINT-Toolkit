@@ -119,7 +119,7 @@ $context = stream_context_create([
     ],
 ]);
 
-$token = '675d36e9bd0c3689391835cxl5d6c9c';
+$token = '6 cccccc';
 
 $url = "https://geocode.maps.co/search?q={$la}&api_key=675d36e9bd0c3689391835cxl5d6c9c";
 
